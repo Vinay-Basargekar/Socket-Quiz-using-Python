@@ -2,6 +2,18 @@
 
 This is a socket based multiplayer quiz based on Python
 
+**Find your IP address**
+
+1. Open a terminal and type `ifconfig | grep inet`
+2. Look for the `inet` address
+3. This is your IP address
+    - Example:
+        ```bash
+        inet 192.168.1.7 netmask 0xffffff00 broadcast 192.168.1.255
+        ```
+4. This is your IP address
+5. you can use port as 5000 or 3000 or 8000
+
 **Instructions**
 
 1. Download the files `server.py` and `client.py`
